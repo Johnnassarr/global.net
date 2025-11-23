@@ -1,5 +1,7 @@
 ﻿# GlobalNet 2 API
 
+ Pro eu to com problema pra subir o codigo sem as pastas para o git quando eu do cd ele não vai e nem mostar nada foi o unico jeito que subio o codgo foi mal
+
 GlobalNet 2 e a API que alimenta a nossa rede social de sustentabilidade: combinamos missoes diarias, feed colaborativo e avaliacoes gamificadas para incentivar habitos que geram impacto real no planeta. Este repositorio concentra todo o backend em .NET 8, integrado ao Oracle da FIAP via Dapper.
 
 ## Nossa solucao
